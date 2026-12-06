@@ -1,5 +1,5 @@
 /* © 2026 Dongwook Kim <myami011@gmail.com> (GitHub: myami011). All rights reserved. */
-const VER = 'harujang-v12';
+const VER = 'harujang-v13';
 const ST = 'harujang-state', STK = './__state';
 const SHELL = [
   './',
